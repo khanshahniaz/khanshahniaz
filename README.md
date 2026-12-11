@@ -9,7 +9,7 @@ Nanchang Hangkong University · Nanchang, China
 
 - **MS in Instrumental Science and Technology**, Nanchang Hangkong University *(Expected July 2027)*  
   CGPA: **3.94 / 4.00** ·
-- **B.Sc. in Physics**  
+- **BS. in Physics**  
   CGPA: **3.82 / 4.00** · **1st Position** · KP Government Merit Award
 
 ---
