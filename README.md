@@ -1,14 +1,14 @@
 # Shah Niaz Khan
 
-**M.Sc. Researcher in Instrumental Science and Technology**  
+**MS Researcher in Instrumental Science and Technology**  
 Nanchang Hangkong University · Nanchang, China
 
 ---
 
 ## Academic Background
 
-- **M.Sc. in Instrumental Science and Technology**, Nanchang Hangkong University *(Expected July 2027)*  
-  CGPA: **3.94 / 4.00** · **1st Rank** in the 2024 Cohort
+- **MS in Instrumental Science and Technology**, Nanchang Hangkong University *(Expected July 2027)*  
+  CGPA: **3.94 / 4.00** ·
 - **B.Sc. in Physics**  
   CGPA: **3.82 / 4.00** · **1st Position** · KP Government Merit Award
 
@@ -20,7 +20,7 @@ My research integrates **computational ultrasonics**, **inverse problems**, and 
 
 - **Ultrasonic Guided-Wave Modeling:** Analytical and finite-element modeling of guided-wave propagation in cylindrical waveguides and steel pipes.
 - **Dispersion Curve Inversion:** Physics-Informed Neural Networks (PINNs), Vision Transformers (ViT), and ResNet-18 architectures for inverse characterization of waveguide structures.
-- **Physics-Informed Symbolic Regression:** Analytical discovery of cylindrical waveguide mode shapes using `PySR` and `gplearn`.
+- **Physics-Informed Symbolic Regression:** Analytical discovery of cylindrical waveguide Displacment mode shapes using `PySR` and `gplearn`.
 
 ---
 
@@ -33,14 +33,14 @@ My research integrates **computational ultrasonics**, **inverse problems**, and 
 2. **Physics-Informed Symbolic Regression for Cylindrical Waveguides**  
    Data-driven analytical discovery of cylindrical waveguide mode shapes constrained by guided-wave physics. *(Python, PySR, gplearn)*
 3. **Analytical & FEM Ultrasonic Guided-Wave Solvers**  
-   Dispersion modeling and multiphysics validation for pipeline SHM/NDT applications. *(MATLAB, COMSOL Multiphysics, ABAQUS, ANSYS)*
+   Dispersion modeling and multiphysics validation for pipeline SHM/NDT applications. *(MATLAB, COMSOL Multiphysics)*
 
 ---
 
 ## Conference Presentation
 
 - **20th Symposium on Piezoelectricity, Acoustic Waves, and Device Applications (SPAWDA)**  
-  Presented research on *Physics-Informed Symbolic Regression for Analytical Discovery of Cylindrical Waveguide Mode Shapes*.
+  Presented research on *Physics-Informed Symbolic Regression for Analytical Discovery of Cylindrical Waveguide Displacement Mode Shapes*.
 
 ---
 
@@ -48,5 +48,5 @@ My research integrates **computational ultrasonics**, **inverse problems**, and 
 
 - **Scientific Machine Learning:** Python, PyTorch, TensorFlow/Keras, PySR, gplearn, NumPy, SciPy
 - **Analytical & Numerical Computing:** MATLAB
-- **FEM & Multiphysics Simulation:** COMSOL Multiphysics, ABAQUS, ANSYS
+- **FEM & Multiphysics Simulation:** COMSOL Multiphysics
 - **Technical Authoring:** LaTeX
